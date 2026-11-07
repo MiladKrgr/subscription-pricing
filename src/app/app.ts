@@ -1,12 +1,23 @@
-import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
+import { Component } from '@angular/core';
 
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  standalone: true,
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
 export class App {
-  protected readonly title = signal('subscription-pricing');
+  selectedPlan: string = '';
+
+  selectPlan(planName: string) {
+    this.selectedPlan = planName;
+    alert('پلن انتخاب شد: ' + planName);
+  }
+
+  openDiscountPrompt() {
+    const code = prompt('کد تخفیف خود را وارد کنید:');
+    if (code) {
+      alert('کد تخفیف ثبت شد: ' + code);
+    }
+  }
 }

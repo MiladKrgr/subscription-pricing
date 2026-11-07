@@ -1,0 +1,24 @@
+/* افکت نرم بالا آمدن کارت هنگام هاور */
+.col-12.col-md-6.col-xl-4 > div {
+  transition: transform 0.3s ease, box-shadow 0.3s ease !important;
+}
+
+.col-12.col-md-6.col-xl-4 > div:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 1rem 2rem rgba(0, 0, 0, 0.12) !important;
+}
+
+
+
+/* بازخورد کلیک روی دکمه‌ها */
+.btn {
+  transition: transform 0.15s ease, filter 0.15s ease;
+}
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+.btn:hover {
+  filter: brightness(1.08);
+}

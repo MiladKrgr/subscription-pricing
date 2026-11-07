@@ -1,1 +1,62 @@
-/* You can add global styles to this file, and also import other style files */
+@import 'bootstrap/dist/css/bootstrap.min.css';
+@import 'bootstrap-icons/font/bootstrap-icons.css';
+
+/* ----------------------------------------
+   Theme Color Variables
+   ---------------------------------------- */
+:root {
+  --bs-lily: #d8b8ff;
+  --bs-lily-rgb: 216, 184, 255;
+  
+  --bs-blue: #323bba;
+  --bs-blue-rgb: 50, 59, 186;
+
+  --bs-skyblue: #7dbefa;
+  --bs-skyblue-rgb: 125, 190, 250;
+
+  --bs-btn-blue: #2d60cf;
+  --bs-btn-blue-rgb: 45, 96, 207;
+
+  --bs-purple: #8d56fc;
+  --bs-purple-rgb: 141, 86, 252;
+}
+
+/* ----------------------------------------
+   Custom Color Utilities
+   ---------------------------------------- */
+.bg-lily { background-color: var(--bs-lily) !important; }
+.text-lily { color: var(--bs-lily) !important; }
+
+.bg-blue { background-color: var(--bs-blue) !important; }
+.text-blue { color: var(--bs-blue) !important; }
+
+.bg-skyblue { background-color: var(--bs-skyblue) !important; }
+.text-skyblue { color: var(--bs-skyblue) !important; }
+
+.bg-btn-blue { background-color: var(--bs-btn-blue) !important; }
+.text-btn-blue { color: var(--bs-btn-blue) !important; }
+
+.bg-purple { background-color: var(--bs-purple) !important; }
+.text-purple { color: var(--bs-purple) !important; }
+
+   /* Micro-interactions */
+.card {
+  transition: transform 0.25s ease, box-shadow 0.25s ease !important;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 1rem 2.2rem rgba(0, 0, 0, 0.12) !important;
+}
+
+.btn {
+  transition: transform 0.15s ease, filter 0.15s ease;
+}
+
+.btn:active {
+  transform: scale(0.97);
+}
+
+.btn:hover {
+  filter: brightness(1.06);
+}
