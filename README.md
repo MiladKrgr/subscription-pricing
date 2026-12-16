@@ -1,4 +1,4 @@
-#Project Subscription Pricing - پروژه جدول قیمت‌گذاری اشتراک‌ها 💻
+# Project Subscription Pricing - پروژه جدول قیمت‌گذاری اشتراک‌ها 💻
 (Angular 21 + Bootstrap 5 + TypeScript)
 
 
